@@ -1,5 +1,4 @@
 # Prox-Scrapper
-![Screenshot 2023-12-16 203344](https://github.com/Cyber-Dioxide/Prox-Scrapper/assets/93708296/99e3fca2-7645-455d-b498-7268db8739f1)
 
 Welcome to Proxy-Scrapper, your go-to tool for effortlessly gathering and managing proxies! This repository houses a user-friendly proxy scraping tool designed to simplify the process of collecting and utilizing proxies for various application
 # Key Features:
