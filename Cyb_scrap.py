@@ -313,8 +313,7 @@ class CybScrapper:
                                           ░███                        
                                           █████                       
                                          ░░░░░                               
-                        by Cyber-Dioxide
-                    [ Telegram @coding_memz ]
+
                     
     """
         os.system(self.clear)
