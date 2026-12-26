@@ -17,10 +17,4 @@ https://www.youtube.com/shorts/ZzUXK-m_DN0
 * pip install -r requirements.txt
 * python3 Cyb_scrap.py
 
-# Donate
-A tiny donation adds up to buy more coding stuff for testing and releasing in public
 
-Binance BTC Address: bc1qsmuuhkph59qwv4q87p2w4lzudysym72vjqjfa8
-
-# Service
-For any coding related service dm me on [Telegram](https://www.cyox2.com/p/contact.html) or instagram @coding_memz
